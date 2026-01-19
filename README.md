@@ -4,11 +4,13 @@
 
 ### Home lab stack
 
-[![icons-for-md](https://icons-for-md.homelabtales.com/icons?i=proxmox-light,ubuntu-linux,caddy,cloudflare,wireguard,openwrt,unifi,open-webui-light,truenas,home-assistant,esphome)](https://icons-for-md.homelabtales.com)
+[![icons-for-md](https://icons-for-md.homelabtales.com/icons?i=proxmox-light,ubuntu-linux,,truenas,caddy,cloudflare,wireguard)](https://icons-for-md.homelabtales.com)
+[![icons-for-md](https://icons-for-md.homelabtales.com/icons?i=openwrt,unifi,open-webui-light,home-assistant,esphome)](https://icons-for-md.homelabtales.com)
 
 ### Dev stack (my go-to for projects)
 
-[![icons-for-md](https://icons-for-md.homelabtales.com/icons?i=vscode,git,html-light,css-light,javascript,mongodb,nodejs-alt,bootstrap,vite)](https://icons-for-md.homelabtales.com) [![My Skills](https://skillicons.dev/icons?i=vue,pinia)](https://skillicons.dev)
+[![icons-for-md](https://icons-for-md.homelabtales.com/icons?i=vscode,git,html-light,css-light,javascript,bootstrap)](https://icons-for-md.homelabtales.com)
+[![icons-for-md](https://icons-for-md.homelabtales.com/icons?i=mongodb,nodejs-alt,vite,vue-js,pinia)](https://icons-for-md.homelabtales.com)
 
 ### DevOps stack
 
