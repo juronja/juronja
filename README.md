@@ -5,7 +5,7 @@
 ### Home lab stack
 
 [![icons-for-md](https://icons-for-md.homelabtales.com/icons?i=proxmox-light,ubuntu-linux,,truenas,caddy,cloudflare,wireguard)](https://icons-for-md.homelabtales.com)
-[![icons-for-md](https://icons-for-md.homelabtales.com/icons?i=openwrt,unifi,open-webui-light,home-assistant,esphome)](https://icons-for-md.homelabtales.com)
+[![icons-for-md](https://icons-for-md.homelabtales.com/icons?i=openwrt,unifi,open-webui-light,home-assistant,esphome,ollama-dark)](https://icons-for-md.homelabtales.com)
 
 ### Dev stack (my go-to for projects)
 
@@ -14,7 +14,8 @@
 
 ### DevOps stack
 
-[![icons-for-md](https://icons-for-md.homelabtales.com/icons?i=proxmox-light,docker,jenkins,shell-light,ansible-light)](https://icons-for-md.homelabtales.com)
+[![icons-for-md](https://icons-for-md.homelabtales.com/icons?i=proxmox-light,docker,shell-light,ansible-light,jenkins,teamcity)](https://icons-for-md.homelabtales.com)
+[![icons-for-md](https://icons-for-md.homelabtales.com/icons?i=github-light,artifactory)](https://icons-for-md.homelabtales.com)
 
 ### Cloud (using occasionally)
 
